@@ -1,0 +1,12 @@
+{
+  "homework": [
+    {"id": 1, "subject": "Математика", "task": "Стр. 45, №12, №14", "done": false},
+    {"id": 2, "subject": "Русский язык", "task": "Упр. 120", "done": false}
+  ],
+  "polls": [],
+  "settings": {
+    "theme": "dark",
+    "style": "metro",
+    "accent": "#0078d4"
+  }
+}
